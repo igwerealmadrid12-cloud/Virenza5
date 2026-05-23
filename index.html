@@ -1,0 +1,380 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VIRENZA | Luxury Streetwear</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?
+family=Poppins:wght@300;400;500;600;700;800&family=Teko:wght@400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<link rel="stylesheet" href="style.css">
+<!-- <link rel="stylesheet" href="./script.js"> -->
+<script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+<a href="#" class="logo">VIRENZA</a>
+<nav class="navbar">
+<a href="#home">Home</a>
+<a href="#products">Shop</a>
+<a href="#collection">Collections</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a href="admin.html">admin</a>
+<a href="admin.html" class="admin-btn">
+<i class="fas fa-lock"></i>
+</a>
+</nav>
+<div class="header-icons">
+<i class="fas fa-search"></i>
+<i class="fas fa-user"></i>
+<i class="fas fa-shopping-bag" id="cart-icon"></i>
+</div>
+</header>
+<!-- HERO -->
+<section class="hero" id="home">
+
+<div class="hero-content">
+<p class="small-text">Luxury Streetwear</p>
+<h1>BUILT FOR <span>CONFIDENCE</span></h1>
+<p class="hero-desc">
+ Premium fabrics. Timeless designs. Made for the bold.
+</p>
+<div class="hero-buttons">
+<a href="#products" class="btn gold-btn">SHOP NOW</a>
+<a href="#collection" class="btn outline-btn">EXPLORE COLLECTION</a>
+</div>
+</div>
+</section>
+<!-- FEATURES -->
+<section class="features">
+<div class="feature-box">
+<i class="fa-regular fa-gem"></i>
+<div>
+<h3>Premium Quality</h3>
+<p>Luxury fabrics & clean finishing</p>
+</div>
+</div>
+<div class="feature-box">
+<i class="fas fa-truck"></i>
+<div>
+<h3>Fast Delivery</h3>
+<p>Nationwide delivery across Nigeria</p>
+</div>
+</div>
+<div class="feature-box">
+<i class="fas fa-shield"></i>
+<div>
+<h3>Secure Payment</h3>
+<p>Protected by Paystack</p>
+</div>
+</div>
+<div class="feature-box">
+<i class="fas fa-headset"></i>
+<div>
+<h3>24/7 Support</h3>
+<p>Always available for you</p>
+</div>
+</div>
+</section>
+
+<!-- LOGIN MODAL -->
+
+<div class="login-modal" id="loginModal">
+
+    <div class="login-box">
+
+        <i class="fas fa-times close-login" id="closeLogin"></i>
+
+        <h2>LOGIN</h2>
+
+        <input type="email" placeholder="Email Address">
+
+        <input type="password" placeholder="Password">
+
+        <button>LOGIN</button>
+
+    </div>
+
+</div>
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+    <div class="about-image">
+        <img src="./img/WhatsApp Image 2025-12-31 at 14.34.01.jpeg" alt="">
+    </div>
+
+    <div class="about-content">
+
+        <p class="small-title">ABOUT VIRENZO</p>
+
+        <h2>Luxury Streetwear Crafted For The Bold.</h2>
+
+        <p>
+            VIRENZO is more than fashion.
+            It is confidence, identity, and timeless luxury.
+            Every piece is designed with premium fabrics,
+            clean aesthetics, and modern street culture in mind.
+        </p>
+
+        <p>
+            Our mission is to create premium clothing
+            that blends luxury and streetwear into one
+            powerful lifestyle brand.
+        </p>
+
+        <div class="about-features">
+
+            <div class="about-box">
+                <i class="fas fa-gem"></i>
+                <span>Premium Quality</span>
+            </div>
+
+            <div class="about-box">
+                <i class="fas fa-shirt"></i>
+                <span>Luxury Designs</span>
+            </div>
+
+            <div class="about-box">
+                <i class="fas fa-truck-fast"></i>
+                <span>Fast Delivery</span>
+            </div>
+
+        </div>
+
+        <a href="#products" class="btn gold-btn">
+            SHOP COLLECTION
+        </a>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+<div class="section-title">
+<p>OUR COLLECTION</p>
+<h2>FEATURED PRODUCTS</h2>
+</div>
+<div class="categories">
+<button class="active">ALL</button>
+<button>T-SHIRTS</button>
+<button>HOODIES</button>
+<button>ACCESSORIES</button>
+</div>
+<div class="product-grid">
+<div class="product-card">
+<span class="badge">NEW</span>
+<img src="./img/WhatsApp Image 2025-12-31 at 14.34.01.jpeg" alt="">
+<div class="product-info">
+<h3>Nuel Drip Tee</h3>
+<p>₦15,000</p>
+<button class="product-btn" onclick="addToCart('Nuel Drip Tee',15000)">
+    <i class="fas fa-bag-shopping"></i>
+    ADD TO CART
+</button>
+
+</button>
+</div>
+</div>
+<div class="product-card">
+<span class="badge">NEW</span>
+<img src="./img/WhatsApp Image 2026-01-03 at 23.56.54.jpeg" alt="">
+<div class="product-info">
+<h3>Urban Hoodie</h3>
+<p>₦25,000</p>
+<button class="product-btn" onclick="addToCart('Nuel Drip Tee',15000)">
+    <i class="fas fa-bag-shopping"></i>
+    ADD TO CART
+</button>
+
+</button>
+</div>
+</div>
+<div class="product-card">
+<img src="./img/WhatsApp Image 2026-01-09 at 11.18.21.jpeg" alt="">
+
+<div class="product-info">
+<h3>Classic Shirt</h3>
+<p>₦12,000</p>
+<button class="product-btn" onclick="addToCart('Nuel Drip Tee',15000)">
+    <i class="fas fa-bag-shopping"></i>
+    ADD TO CART
+</button>
+
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- BANNER -->
+<section class="banner" id="collection">
+<div class="banner-overlay">
+<div>
+<p>LIMITED DROP</p>
+<h2>EXCLUSIVE PIECES. TIMELESS STYLE.</h2>
+<a href="#products" class="btn gold-btn">SHOP NEW ARRIVALS</a>
+</div>
+</div>
+</section>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="section-title">
+<p>CONTACT US</p>
+<h2>GET IN TOUCH</h2>
+</div>
+<form action="https://formspree.io/f/xnjrzdag" method="POST">
+
+<input type="text" name="name" placeholder="Your Name">
+
+<input type="email" name="email" placeholder="Your Email">
+
+<input type="text" name="phone" placeholder="Phone Number">
+
+<textarea name="message" placeholder="Your Message"></textarea>
+
+<button type="submit">SEND MESSAGE</button>
+
+</form>
+</section>
+<!-- CART -->
+<div class="cart-panel" id="cart-panel">
+<div class="cart-top">
+<h2>YOUR CART</h2>
+<i class="fas fa-times" id="close-cart"></i>
+</div>
+
+<div id="cart-items"></div>
+<div class="cart-summary">
+<div>
+<span>Subtotal</span>
+<span>₦<span id="cart-total">0</span></span>
+</div>
+<div>
+<span>Delivery</span>
+<span>₦2,000</span>
+</div>
+<div class="final-total">
+<span>Total</span>
+<span>₦<span id="final-total">0</span></span>
+</div>
+</div>
+<div class="checkout-form">
+<h3>CHECKOUT DETAILS</h3>
+<input type="text" id="customer-name" placeholder="Full Name">
+<input type="email" id="customer-email" placeholder="Email Address">
+<input type="text" id="customer-phone" placeholder="Phone Number">
+<input type="text" id="customer-address" placeholder="Delivery 
+Address">
+<button onclick="checkout()" class="checkout-btn">
+<i class="fas fa-lock"></i>
+ PROCEED TO CHECKOUT
+</button>
+</div>
+</div>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="footer-grid">
+<div>
+<h2>VIRENZA</h2>
+<p>
+ Luxury streetwear for the bold.
+ Premium quality. Timeless designs.
+</p>
+<div class="socials">
+
+<a href="https://instagram.com/yourusername" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://twitter.com/yourusername" target="_blank">
+<i class="fab fa-x-twitter"></i>
+</a>
+
+<a href="https://facebook.com/yourusername" target="_blank">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="https://tiktok.com/@yourusername" target="_blank">
+<i class="fab fa-tiktok"></i>
+</a>
+
+</div>
+</div>
+<div>
+<h3>SHOP</h3>
+<a href="#">All Products</a>
+<a href="#">T-Shirts</a>
+<a href="#">Hoodies</a>
+<a href="#">Accessories</a>
+</div>
+<div>
+<h3>CUSTOMER CARE</h3>
+<a href="#">FAQs</a>
+<a href="#">Shipping</a>
+<a href="#">Returns</a>
+<a href="#">Track Order</a>
+</div>
+<div>
+<h3>NEWSLETTER</h3>
+<div class="newsletter">
+<input type="email" placeholder="Enter your email">
+<button>SUBSCRIBE</button>
+</div>
+</div>
+</div>
+<div class="copyright">
+ © 2026 VIRENZA. All rights reserved.
+</div>
+</footer>
+<script src="script.js"></script>
+<script src="https://js.paystack.co/v1/inline.js"></script>
+
+<script>
+function payNow(){
+
+    let name = document.getElementById("customerName").value;
+    let phone = document.getElementById("customerPhone").value;
+    let address = document.getElementById("customerAddress").value;
+
+    if(!name || !phone || !address){
+        alert("Please fill all details");
+        return;
+    }
+
+    let total = cart.reduce((sum,item)=> sum + item.price*item.qty,0);
+
+    let handler = PaystackPop.setup({
+        key: 'pk_test_374cd9d8161cd669f41e0c2e05a145c2c8561717',
+        email: "customer@email.com",
+        amount: total * 100,
+        currency: "NGN",
+
+        metadata: {
+            custom_fields: [
+                { display_name: "Name", value: name },
+                { display_name: "Phone", value: phone },
+                { display_name: "Address", value: address }
+            ]
+        },
+
+        callback: function(response){
+            alert("Payment successful!");
+            cart = [];
+            localStorage.removeItem("cart");
+            displayCart();
+        }
+    });
+
+    handler.openIframe();
+}
+</script>
+</body>
+</html>
